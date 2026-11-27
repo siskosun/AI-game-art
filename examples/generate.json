@@ -1,0 +1,7 @@
+{
+  "provider": "procedural",
+  "actor": "example-maker",
+  "estimated_cost": 0,
+  "options": {"seed": 42},
+  "idempotency_key": "forest-tonic-example-001"
+}

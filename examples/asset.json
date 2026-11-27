@@ -1,0 +1,17 @@
+{
+  "slug": "forest-tonic",
+  "name": "林间药剂",
+  "category": "prop",
+  "family": "woodland-kit",
+  "entity": "tonic",
+  "spec": {
+    "width": 128,
+    "height": 128,
+    "transparent": true,
+    "pixel_art": false,
+    "pivot": [0.5, 0.8],
+    "prompt": "单个林间药剂瓶，完整主体，透明背景。",
+    "negative_prompt": "文字、水印、主体裁切",
+    "recipe": "potion"
+  }
+}

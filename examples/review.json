@@ -1,0 +1,7 @@
+{
+  "decision": "approve",
+  "actor": "example-independent-reviewer",
+  "actor_type": "agent",
+  "note": "这是输入格式示例。实际使用前须看图，并将此句替换为本次可验证的评审理由。",
+  "dimensions": {}
+}

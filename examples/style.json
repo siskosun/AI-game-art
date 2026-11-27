@@ -1,0 +1,13 @@
+{
+  "name": "暖色道具 v1",
+  "spec": {
+    "summary": "圆润剪影、少量色块、左上光源。",
+    "palette": ["#273d3b", "#d9a441", "#7da08a", "#f4e7cb", "#c96b53"],
+    "rules": [
+      {"id": "whole-silhouette", "scope": "project", "target": "*", "strength": "must", "instruction": "保持完整主体和清晰轮廓。", "reason": "小尺寸识别"},
+      {"id": "soft-light", "scope": "project", "target": "*", "strength": "should", "instruction": "左上光源、克制高光。", "reason": "保持同组资产一致"}
+    ],
+    "references": [],
+    "tokens": {}
+  }
+}

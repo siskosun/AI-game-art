@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Game Art"
+  short_description: "统一游戏美术方向、参考图生成、独立评审与可追溯的引擎素材交付"
+  default_prompt: "使用 $ai-game-art 按当前项目规范制作并评审一组可交付的游戏资产。"
